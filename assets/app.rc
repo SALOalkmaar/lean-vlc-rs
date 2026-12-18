@@ -1,0 +1,6 @@
+// Compiled into app.res, which build.rs links into the exe. After changing
+// this file or the icon (see make_icon.py), rebuild app.res (Windows SDK):
+//   rc /nologo /fo assets\app.res assets\app.rc
+
+// 1 = the icon Windows shows for the exe; main.rs loads it as resource 1.
+1 ICON "app.ico"
